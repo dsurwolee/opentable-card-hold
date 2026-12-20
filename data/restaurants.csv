@@ -1,0 +1,121 @@
+restaurant_id,name,cuisine,neighborhood,seats
+1,Alma Table,American,West Village,64
+2,Birch Osteria,Italian,Williamsburg,48
+3,Corner Izakaya,Japanese,Flatiron,96
+4,Dune Cantina,Mexican,Lower East Side,64
+5,Ember Bistro,French,Upper West Side,80
+6,Fig Grill,Steakhouse,Cobble Hill,64
+7,Gilda Table,American,Williamsburg,64
+8,Harrow Osteria,Italian,Flatiron,48
+9,Isola Izakaya,Japanese,Lower East Side,64
+10,Juniper Cantina,Mexican,Upper West Side,40
+11,Kestrel Bistro,French,Cobble Hill,80
+12,Lark Grill,Steakhouse,West Village,64
+13,Marrow Table,American,Flatiron,40
+14,Nonna Osteria,Italian,Lower East Side,40
+15,Olmo Izakaya,Japanese,Upper West Side,48
+16,Pico Cantina,Mexican,Cobble Hill,56
+17,Quill Bistro,French,West Village,40
+18,Rosa Grill,Steakhouse,Williamsburg,56
+19,Saffron Table,American,Lower East Side,56
+20,Tide Osteria,Italian,Upper West Side,64
+21,Alma Izakaya,Japanese,Cobble Hill,64
+22,Birch Cantina,Mexican,West Village,32
+23,Corner Bistro,French,Williamsburg,48
+24,Dune Grill,Steakhouse,Flatiron,64
+25,Ember Table,American,Upper West Side,40
+26,Fig Osteria,Italian,Cobble Hill,96
+27,Gilda Izakaya,Japanese,West Village,96
+28,Harrow Cantina,Mexican,Williamsburg,56
+29,Isola Bistro,French,Flatiron,48
+30,Juniper Grill,Steakhouse,Lower East Side,40
+31,Kestrel Table,American,Cobble Hill,56
+32,Lark Osteria,Italian,West Village,96
+33,Marrow Izakaya,Japanese,Williamsburg,80
+34,Nonna Cantina,Mexican,Flatiron,48
+35,Olmo Bistro,French,Lower East Side,48
+36,Pico Grill,Steakhouse,Upper West Side,64
+37,Quill Table,American,West Village,32
+38,Rosa Osteria,Italian,Williamsburg,40
+39,Saffron Izakaya,Japanese,Flatiron,56
+40,Tide Cantina,Mexican,Lower East Side,40
+41,Alma Bistro,French,Upper West Side,96
+42,Birch Grill,Steakhouse,Cobble Hill,80
+43,Corner Table,American,Williamsburg,56
+44,Dune Osteria,Italian,Flatiron,32
+45,Ember Izakaya,Japanese,Lower East Side,80
+46,Fig Cantina,Mexican,Upper West Side,32
+47,Gilda Bistro,French,Cobble Hill,96
+48,Harrow Grill,Steakhouse,West Village,96
+49,Isola Table,American,Flatiron,32
+50,Juniper Osteria,Italian,Lower East Side,56
+51,Kestrel Izakaya,Japanese,Upper West Side,64
+52,Lark Cantina,Mexican,Cobble Hill,80
+53,Marrow Bistro,French,West Village,32
+54,Nonna Grill,Steakhouse,Williamsburg,40
+55,Olmo Table,American,Lower East Side,56
+56,Pico Osteria,Italian,Upper West Side,56
+57,Quill Izakaya,Japanese,Cobble Hill,48
+58,Rosa Cantina,Mexican,West Village,64
+59,Saffron Bistro,French,Williamsburg,32
+60,Tide Grill,Steakhouse,Flatiron,56
+61,Alma Table,American,Upper West Side,32
+62,Birch Osteria,Italian,Cobble Hill,48
+63,Corner Izakaya,Japanese,West Village,64
+64,Dune Cantina,Mexican,Williamsburg,64
+65,Ember Bistro,French,Flatiron,48
+66,Fig Grill,Steakhouse,Lower East Side,64
+67,Gilda Table,American,Cobble Hill,80
+68,Harrow Osteria,Italian,West Village,96
+69,Isola Izakaya,Japanese,Williamsburg,64
+70,Juniper Cantina,Mexican,Flatiron,64
+71,Kestrel Bistro,French,Lower East Side,80
+72,Lark Grill,Steakhouse,Upper West Side,48
+73,Marrow Table,American,West Village,56
+74,Nonna Osteria,Italian,Williamsburg,96
+75,Olmo Izakaya,Japanese,Flatiron,32
+76,Pico Cantina,Mexican,Lower East Side,40
+77,Quill Bistro,French,Upper West Side,64
+78,Rosa Grill,Steakhouse,Cobble Hill,32
+79,Saffron Table,American,Williamsburg,32
+80,Tide Osteria,Italian,Flatiron,80
+81,Alma Izakaya,Japanese,Lower East Side,96
+82,Birch Cantina,Mexican,Upper West Side,96
+83,Corner Bistro,French,Cobble Hill,96
+84,Dune Grill,Steakhouse,West Village,32
+85,Ember Table,American,Flatiron,80
+86,Fig Osteria,Italian,Lower East Side,32
+87,Gilda Izakaya,Japanese,Upper West Side,80
+88,Harrow Cantina,Mexican,Cobble Hill,64
+89,Isola Bistro,French,West Village,32
+90,Juniper Grill,Steakhouse,Williamsburg,80
+91,Kestrel Table,American,Lower East Side,32
+92,Lark Osteria,Italian,Upper West Side,56
+93,Marrow Izakaya,Japanese,Cobble Hill,40
+94,Nonna Cantina,Mexican,West Village,32
+95,Olmo Bistro,French,Williamsburg,56
+96,Pico Grill,Steakhouse,Flatiron,48
+97,Quill Table,American,Upper West Side,56
+98,Rosa Osteria,Italian,Cobble Hill,32
+99,Saffron Izakaya,Japanese,West Village,56
+100,Tide Cantina,Mexican,Williamsburg,64
+101,Alma Bistro,French,Flatiron,40
+102,Birch Grill,Steakhouse,Lower East Side,80
+103,Corner Table,American,Cobble Hill,48
+104,Dune Osteria,Italian,West Village,48
+105,Ember Izakaya,Japanese,Williamsburg,32
+106,Fig Cantina,Mexican,Flatiron,80
+107,Gilda Bistro,French,Lower East Side,56
+108,Harrow Grill,Steakhouse,Upper West Side,64
+109,Isola Table,American,West Village,40
+110,Juniper Osteria,Italian,Williamsburg,80
+111,Kestrel Izakaya,Japanese,Flatiron,56
+112,Lark Cantina,Mexican,Lower East Side,32
+113,Marrow Bistro,French,Upper West Side,80
+114,Nonna Grill,Steakhouse,Cobble Hill,32
+115,Olmo Table,American,Williamsburg,32
+116,Pico Osteria,Italian,Flatiron,40
+117,Quill Izakaya,Japanese,Lower East Side,96
+118,Rosa Cantina,Mexican,Upper West Side,96
+119,Saffron Bistro,French,Cobble Hill,48
+120,Tide Grill,Steakhouse,West Village,48
