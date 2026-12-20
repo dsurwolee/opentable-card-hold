@@ -1,6 +1,6 @@
 # Should OpenTable hold a card for every booking?
 
-A data scientist case study with simulated data, from [DataInterview](https://www.datainterview.com/projects/opentable-card-hold).
+A data scientist case study from [DataInterview](https://www.datainterview.com/projects/opentable-card-hold).
 
 Restaurants lose money when a party books and never shows up. In this test, half of the diners had to enter a card to finish booking. No-shows fell, and the question is whether restaurants seated more people.
 
